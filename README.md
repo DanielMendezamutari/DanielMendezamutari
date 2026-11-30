@@ -2,7 +2,7 @@
 
 **Desarrollador Full Stack** · Santa Cruz de la Sierra, Bolivia 🇧🇴 · **Disponible para trabajo remoto** (UTC-4, horario compatible con LATAM y EE. UU.)
 
-Construyo sistemas de gestión que usan negocios reales todos los días: puntos de venta, inventario, cobranza y conciliación de caja con IA, conectados a WhatsApp y a apps móviles offline.
+Desde 2023 construyo, con mi marca **Ribersoft**, sistemas de gestión que usan negocios reales todos los días: puntos de venta, inventario, cobranza y conciliación de caja con IA, conectados a WhatsApp y a apps móviles offline.
 
 ## 🛠️ Stack
 
@@ -22,6 +22,10 @@ Construyo sistemas de gestión que usan negocios reales todos los días: puntos 
 | **Sistema de servicio técnico** | Órdenes, garantías y cotizaciones enviadas por WhatsApp | Laravel 12 · JWT · Vue 3 |
 
 <!-- Cuando tengas las versiones demo públicas, enlaza cada proyecto aquí y fíjalos en el perfil -->
+
+## 🌎 Idiomas
+
+Español nativo · Inglés básico (A2, en formación)
 
 ## 📫 Contacto
 
